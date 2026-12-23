@@ -1,0 +1,46 @@
+:root{--bg:#f6f7f9;--card:#fff;--text:#1a1d21;--muted:#6b7280;--border:#e5e7eb;--accent:#2563eb;--warn:#b45309;--warnbg:#fff8e1}
+@media(prefers-color-scheme:dark){:root{--bg:#111418;--card:#1a1e24;--text:#e8eaed;--muted:#9aa3af;--border:#2a3038;--warnbg:#2a2110}}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,"Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.shell{display:flex;min-height:100vh}
+.side{width:240px;background:var(--card);border-right:1px solid var(--border);padding:20px 14px;flex-shrink:0}
+.side h1{font-size:17px;margin:0 6px 18px}.side h2{font-size:12px;color:var(--muted);margin:18px 6px 6px;letter-spacing:.08em}
+.side a{display:block;padding:7px 10px;border-radius:8px;color:var(--text);font-size:14px}
+.side a:hover{background:var(--bg);text-decoration:none}.side a.on{background:#e8effc;color:var(--accent);font-weight:600}
+.main{flex:1;padding:28px 36px;max-width:1060px;margin:0 auto;width:100%}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px}
+.card h3{margin:0 0 6px;font-size:16px}.meta{color:var(--muted);font-size:13px}
+.badge{display:inline-block;background:#e8effc;color:var(--accent);border-radius:4px;padding:1px 8px;font-size:12px;margin-right:4px}
+.badge.must{background:#fde8e8;color:#b91c1c}.badge.read{background:#e8effc}.badge.skim{background:#eee;color:#666}
+.stat-row{display:flex;gap:14px;flex-wrap:wrap;margin:16px 0}
+.stat{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:14px 22px;min-width:120px}
+.stat-v{font-size:26px;font-weight:700}.stat-l{color:var(--muted);font-size:13px}
+.entry{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px 20px;margin:14px 0}
+.entry h3{margin:0 0 4px;font-size:16px}
+table{border-collapse:collapse;width:100%;background:var(--card);margin:14px 0}
+th,td{border:1px solid var(--border);padding:7px 11px;text-align:left;font-size:14px}
+.callout{background:var(--warnbg);border-left:4px solid #f0b429;border-radius:6px;padding:12px 16px;margin:14px 0}
+.callout.conclusion{background:#e9f7ee;border-color:#22a35a}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0;align-items:center}
+.filters button,.btn{border:1px solid var(--border);background:var(--card);color:var(--text);border-radius:8px;padding:6px 14px;cursor:pointer;font-size:14px}
+.filters button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+input[type=search],input[type=text],input[type=password]{border:1px solid var(--border);background:var(--card);color:var(--text);border-radius:8px;padding:8px 12px;font-size:14px}
+.toc{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:14px 20px;margin:16px 0}
+.toc a{display:block;padding:3px 0;font-size:14px}.toc .l3{padding-left:18px}
+.dash-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.widget{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px}
+.widget.stale{border-color:#f0b429;box-shadow:0 0 0 1px #f0b429 inset}
+.widget h3{margin:0 0 4px;font-size:15px}
+.asof{color:var(--muted);font-size:12px;margin-bottom:10px}
+.asof .stale-tag{color:var(--warn);font-weight:700}
+.item{padding:9px 0;border-bottom:1px solid var(--border)}.item:last-child{border:0}
+.item .t{font-weight:600;font-size:14px}.item .d{color:var(--muted);font-size:13px}
+.group-name{font-weight:700;margin:12px 0 2px;font-size:14px}
+.login{max-width:360px;margin:14vh auto;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:32px}
+.login h1{font-size:20px;margin:0 0 20px}.login input{width:100%;margin-bottom:12px}
+.login button{width:100%;background:var(--accent);color:#fff;border:0;border-radius:8px;padding:11px;font-size:15px;cursor:pointer}
+.err{color:#b91c1c;font-size:13px;min-height:18px}
+.modal-bg{position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;z-index:50}
+.modal{background:var(--card);border-radius:14px;padding:26px;max-width:560px;width:92%;max-height:84vh;overflow:auto}
+@media(max-width:768px){.side{display:none}.main{padding:18px}.dash-grid{grid-template-columns:1fr}}

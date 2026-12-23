@@ -1,0 +1,16 @@
+services:
+  octop-spaces:
+    build: .
+    container_name: octop-spaces
+    restart: unless-stopped
+    environment:
+      # 首次启动前务必修改以下两项
+      OCTOP_SPACES_SECRET: "change-me-to-a-long-random-string"
+      OCTOP_SPACES_ADMIN: "admin"
+      OCTOP_SPACES_ADMIN_PASSWORD: "change-me-admin-password"
+    ports:
+      # 只绑局域网地址；如 NAS 局域网 IP 为 192.168.1.10，改为 "192.168.1.10:8765:8765"
+      # 禁止在路由器做公网端口映射
+      - "8765:8765"
+    volumes:
+      - ./data:/data
