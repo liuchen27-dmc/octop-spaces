@@ -1,0 +1,8 @@
+id: octop-spaces-tools
+version: 0.1.0
+name: Octop Spaces 工具
+description: 让 Octop 专家智能体读写 octop-spaces 的空间与看板（旁路服务，REST + 专家令牌）
+icon: "🗂️"
+kind: tool
+entry: main.py
+group: productivity
